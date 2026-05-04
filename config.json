@@ -1,0 +1,8 @@
+{
+    "iterations": 10000,
+    "message": {
+        "type": "int",
+        "count": 1
+    }
+}
+
